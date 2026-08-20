@@ -1,0 +1,23 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Environment & API Keys
+.env
+
+# Local Databases & Vector Stores
+vector_db/
+*.sqlite3
+
+# Local Downloads/Media
+downloads/
+
+# OS / IDE Files
+.DS_Store
+.vscode/
+.idea/
